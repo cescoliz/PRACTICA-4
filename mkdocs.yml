@@ -1,0 +1,6 @@
+site_name: Practica 4 Francesc
+theme:
+  name: material
+
+nav:
+  - Documentació: Practica4_Francesc.md
